@@ -170,7 +170,7 @@ useEffect(() => {
 
   const [targetPrice, setTargetPrice] = useState('')
   const [priceAlertCreated, setPriceAlertCreated] = useState(false)
-  const [priceAlerts, setPriceAlerts] = useState<PriceAlert[]>([])
+  const [, setPriceAlerts] = useState<PriceAlert[]>([])
 
   const menuItems = [
     { name: 'Genel Bakış', icon: '⌂' },
